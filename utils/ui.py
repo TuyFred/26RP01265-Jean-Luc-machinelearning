@@ -42,14 +42,14 @@ CUSTOM_CSS = """
         margin: 0;
     }
     .hero {
-        background: linear-gradient(135deg, #001F3F 0%, #003366 55%, #1B4F8A 100%);
-        color: white;
+        background: linear-gradient(135deg, #854D0E 0%, #A16207 55%, #CA8A04 100%);
+        color: #FFF8DC;
         padding: 1.6rem 1.8rem;
         border-radius: 16px;
         margin-bottom: 1.4rem;
     }
     .hero h1 {
-        color: white;
+        color: #FFF8DC;
         margin: 0;
         font-size: clamp(1.15rem, 2.4vw, 1.85rem);
         line-height: 1.3;
@@ -63,19 +63,19 @@ CUSTOM_CSS = """
         box-shadow: 0 8px 20px rgba(11, 31, 58, 0.08);
         margin-bottom: 0.7rem;
     }
-    .project-card-1 { border-top: 8px solid #001F3F; background: linear-gradient(180deg, #D9E4F2 0%, #FFFFFF 100%); }
-    .project-card-2 { border-top: 8px solid #003366; background: linear-gradient(180deg, #E4EDF8 0%, #FFFFFF 100%); }
+    .project-card-1 { border-top: 8px solid #854D0E; background: linear-gradient(180deg, #F5E6B8 0%, #FFF8DC 100%); }
+    .project-card-2 { border-top: 8px solid #A16207; background: linear-gradient(180deg, #F0D78C 0%, #FFF8DC 100%); }
     .project-kicker {
-        color: #001F3F;
+        color: #854D0E;
         font-weight: 700;
         letter-spacing: 0.04em;
         text-transform: uppercase;
         font-size: 0.82rem;
         margin-bottom: 0.45rem;
     }
-    .project-card-2 .project-kicker { color: #003366; }
+    .project-card-2 .project-kicker { color: #A16207; }
     .project-card h2 {
-        color: #001F3F;
+        color: #1A2332;
         margin: 0;
         font-size: clamp(1.15rem, 2vw, 1.45rem);
         line-height: 1.3;
@@ -155,16 +155,16 @@ CUSTOM_CSS = """
         color: #FFFFFF !important;
     }
     .st-key-open_isoko button {
-        background: #001F3F !important;
-        color: #FFFFFF !important;
-        border: 1px solid #001F3F !important;
+        background: #854D0E !important;
+        color: #FFF8DC !important;
+        border: 1px solid #854D0E !important;
         font-weight: 800 !important;
         min-height: 2.8rem !important;
     }
     .st-key-open_water button {
-        background: #003366 !important;
-        color: #FFFFFF !important;
-        border: 1px solid #003366 !important;
+        background: #A16207 !important;
+        color: #FFF8DC !important;
+        border: 1px solid #A16207 !important;
         font-weight: 800 !important;
         min-height: 2.8rem !important;
     }

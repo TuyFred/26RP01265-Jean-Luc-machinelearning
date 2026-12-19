@@ -28,10 +28,10 @@ if project is None:
         """
         <style>
             .stApp {
-                background: linear-gradient(160deg, #D5E2F2 0%, #F4F7FB 42%, #C9D8EC 100%) !important;
+                background: linear-gradient(160deg, #CA8A04 0%, #F3E1A0 42%, #A16207 100%) !important;
             }
             [data-testid="stHeader"] {
-                background: linear-gradient(160deg, #D5E2F2 0%, #F4F7FB 100%) !important;
+                background: linear-gradient(160deg, #CA8A04 0%, #F3E1A0 100%) !important;
             }
         </style>
         """,
