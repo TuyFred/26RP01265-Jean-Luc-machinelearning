@@ -1,0 +1,82 @@
+{
+  "isoko": {
+    "n_customers": 300,
+    "cluster_sizes": {
+      "0": 63,
+      "1": 87,
+      "2": 60,
+      "3": 90
+    },
+    "silhouette": 0.5403222169819042,
+    "hierarchical_ari": 1.0,
+    "pca_explained_variance_ratio": [
+      0.4560401328832141,
+      0.42338505832539014,
+      0.032884541188471166,
+      0.030239322242822025,
+      0.022354791601432528,
+      0.020822139009337003,
+      0.014274014749332925
+    ],
+    "pca_two_components": 0.8794251912086042,
+    "label_match_with_notebook": true,
+    "notes": {
+      "original_rows": 305,
+      "duplicate_rows": 5,
+      "missing_before": {
+        "CustomerID": 0,
+        "Gender": 0,
+        "Age": 6,
+        "District": 0,
+        "MonthlyIncome_RWF": 8,
+        "VisitsPerMonth": 0,
+        "AvgBasket_RWF": 0,
+        "MoMoPayment_Percent": 0,
+        "Distance_km": 5,
+        "Membership_Months": 0
+      },
+      "rows_after_cleaning": 300,
+      "medians": {
+        "Age": 39.0,
+        "MonthlyIncome_RWF": 285500.0,
+        "Distance_km": 2.7
+      }
+    }
+  },
+  "water": {
+    "n_records": 185,
+    "cluster_sizes": {
+      "0": 56,
+      "1": 45,
+      "2": 84
+    },
+    "silhouette": 0.5361276168376639,
+    "pca_explained_variance_ratio": [
+      0.791063831605012,
+      0.14288316059564632,
+      0.025530131403150566,
+      0.0211810589619623,
+      0.011704093448932855,
+      0.007637723985295858
+    ],
+    "pca_two_components": 0.9339469922006584,
+    "label_match_with_notebook": true,
+    "notes": {
+      "original_rows": 185,
+      "duplicate_rows": 0,
+      "missing_before": {
+        "distance_to_water_km": 0,
+        "households_per_water_point": 0,
+        "supply_hours_per_day": 6,
+        "pct_households_connected": 0,
+        "avg_use_m3_per_hh_month": 0,
+        "non_revenue_water_pct": 4
+      },
+      "medians": {
+        "supply_hours_per_day": 10.92,
+        "non_revenue_water_pct": 29.28
+      },
+      "rows_after_cleaning": 185
+    }
+  }
+}
