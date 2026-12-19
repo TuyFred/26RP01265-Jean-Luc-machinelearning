@@ -40,15 +40,17 @@ if project is None:
     hero(APP_TITLE)
     left, right = st.columns(2, gap="large")
     with left:
-        project_card("1", "Project 1", "Isoko Customer Segmentation")
-        if st.button("Open Project 1", key="open_isoko", width="stretch"):
-            st.session_state.selected_project = "isoko"
-            st.rerun()
+        with st.container(border=True, key="choice_isoko"):
+            project_card("1", "Project 1", "Isoko Customer Segmentation", "K-Means · 4 customer groups")
+            if st.button("Open Project 1", key="open_isoko", width="stretch"):
+                st.session_state.selected_project = "isoko"
+                st.rerun()
     with right:
-        project_card("2", "Project 2", "Water Service Area Clustering")
-        if st.button("Open Project 2", key="open_water", width="stretch"):
-            st.session_state.selected_project = "water"
-            st.rerun()
+        with st.container(border=True, key="choice_water"):
+            project_card("2", "Project 2", "Water Service Area Clustering", "K-Means · 3 service groups")
+            if st.button("Open Project 2", key="open_water", width="stretch"):
+                st.session_state.selected_project = "water"
+                st.rerun()
 else:
     top_left, top_right = st.columns([1, 5])
     with top_left:

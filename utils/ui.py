@@ -55,23 +55,39 @@ CUSTOM_CSS = """
         line-height: 1.3;
     }
     .project-card {
-        background: white;
-        border: 1px solid #D5DEE8;
-        border-radius: 16px;
-        padding: 1.4rem 1.3rem 1.1rem 1.3rem;
-        min-height: 150px;
-        box-shadow: 0 8px 20px rgba(11, 31, 58, 0.08);
-        margin-bottom: 0.7rem;
+        background: transparent;
+        border: none;
+        padding: 0.15rem 0.1rem 0.35rem 0.1rem;
+        min-height: 148px;
+        margin-bottom: 0.15rem;
     }
-    .project-card-1 { border-top: 8px solid #854D0E; background: linear-gradient(180deg, #F5E6B8 0%, #FFF8DC 100%); }
-    .project-card-2 { border-top: 8px solid #A16207; background: linear-gradient(180deg, #F0D78C 0%, #FFF8DC 100%); }
+    .project-card-head {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.95rem;
+    }
+    .project-badge {
+        flex: 0 0 3.15rem;
+        width: 3.15rem;
+        height: 3.15rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        font-size: 1.05rem;
+        letter-spacing: 0.02em;
+        color: #FFF8DC;
+        background: #854D0E;
+    }
+    .project-card-2 .project-badge { background: #A16207; }
     .project-kicker {
         color: #854D0E;
         font-weight: 700;
         letter-spacing: 0.04em;
         text-transform: uppercase;
         font-size: 0.82rem;
-        margin-bottom: 0.45rem;
+        margin-bottom: 0.28rem;
     }
     .project-card-2 .project-kicker { color: #A16207; }
     .project-card h2 {
@@ -80,6 +96,22 @@ CUSTOM_CSS = """
         font-size: clamp(1.15rem, 2vw, 1.45rem);
         line-height: 1.3;
     }
+    .project-meta {
+        margin: 0.45rem 0 0 0;
+        color: #6B4A12;
+        font-size: 0.95rem;
+        font-weight: 600;
+    }
+    .st-key-choice_isoko,
+    .st-key-choice_water {
+        background: #FFF8DC !important;
+        border-radius: 20px !important;
+        padding: 1.15rem 1.15rem 1.2rem 1.15rem !important;
+        margin: 0 0 0.4rem 0 !important;
+        box-shadow: 0 14px 28px rgba(88, 48, 8, 0.22) !important;
+    }
+    .st-key-choice_isoko { border: 2px solid #854D0E !important; border-left: 10px solid #854D0E !important; }
+    .st-key-choice_water { border: 2px solid #A16207 !important; border-left: 10px solid #A16207 !important; }
     .test-head {
         border-radius: 12px;
         padding: 1rem 1.1rem;
@@ -189,7 +221,10 @@ CUSTOM_CSS = """
         .block-container { padding-top: 4.5rem !important; padding-left: 0.8rem; padding-right: 0.8rem; }
         .trained-banner { padding: 0.9rem 0.95rem; }
         .hero { padding: 1.1rem 1rem; border-radius: 12px; }
-        .project-card { min-height: auto; padding: 1.1rem 1rem 0.9rem 1rem; }
+        .project-card { min-height: auto; }
+        .project-badge { flex-basis: 2.7rem; width: 2.7rem; height: 2.7rem; }
+        .st-key-choice_isoko,
+        .st-key-choice_water { padding: 0.95rem 0.9rem 1rem 0.9rem !important; }
         div[data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
         .st-key-panel_model,
         .st-key-panel_record,
@@ -214,12 +249,18 @@ def hero(title: str) -> None:
     )
 
 
-def project_card(kind: str, kicker: str, title: str) -> None:
+def project_card(kind: str, kicker: str, title: str, meta: str) -> None:
     st.markdown(
         f"""
         <div class="project-card project-card-{kind}">
-            <div class="project-kicker">{kicker}</div>
-            <h2>{title}</h2>
+            <div class="project-card-head">
+                <div class="project-badge">{kind.zfill(2)}</div>
+                <div>
+                    <div class="project-kicker">{kicker}</div>
+                    <h2>{title}</h2>
+                    <p class="project-meta">{meta}</p>
+                </div>
+            </div>
         </div>
         """,
         unsafe_allow_html=True,
