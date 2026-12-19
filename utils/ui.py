@@ -42,7 +42,7 @@ CUSTOM_CSS = """
         margin: 0;
     }
     .hero {
-        background: linear-gradient(135deg, #14532D 0%, #15803D 100%);
+        background: linear-gradient(135deg, #001F3F 0%, #003366 55%, #1B4F8A 100%);
         color: white;
         padding: 1.6rem 1.8rem;
         border-radius: 16px;
@@ -63,19 +63,19 @@ CUSTOM_CSS = """
         box-shadow: 0 8px 20px rgba(11, 31, 58, 0.08);
         margin-bottom: 0.7rem;
     }
-    .project-card-1 { border-top: 8px solid #15803D; background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 100%); }
-    .project-card-2 { border-top: 8px solid #16A34A; background: linear-gradient(180deg, #ECFDF3 0%, #FFFFFF 100%); }
+    .project-card-1 { border-top: 8px solid #001F3F; background: linear-gradient(180deg, #D9E4F2 0%, #FFFFFF 100%); }
+    .project-card-2 { border-top: 8px solid #003366; background: linear-gradient(180deg, #E4EDF8 0%, #FFFFFF 100%); }
     .project-kicker {
-        color: #15803D;
+        color: #001F3F;
         font-weight: 700;
         letter-spacing: 0.04em;
         text-transform: uppercase;
         font-size: 0.82rem;
         margin-bottom: 0.45rem;
     }
-    .project-card-2 .project-kicker { color: #16A34A; }
+    .project-card-2 .project-kicker { color: #003366; }
     .project-card h2 {
-        color: #0B1F3A;
+        color: #001F3F;
         margin: 0;
         font-size: clamp(1.15rem, 2vw, 1.45rem);
         line-height: 1.3;
@@ -154,11 +154,17 @@ CUSTOM_CSS = """
         border-color: #000000 !important;
         color: #FFFFFF !important;
     }
-    .st-key-open_isoko button,
-    .st-key-open_water button {
-        background: #15803D !important;
+    .st-key-open_isoko button {
+        background: #001F3F !important;
         color: #FFFFFF !important;
-        border: 1px solid #15803D !important;
+        border: 1px solid #001F3F !important;
+        font-weight: 800 !important;
+        min-height: 2.8rem !important;
+    }
+    .st-key-open_water button {
+        background: #003366 !important;
+        color: #FFFFFF !important;
+        border: 1px solid #003366 !important;
         font-weight: 800 !important;
         min-height: 2.8rem !important;
     }

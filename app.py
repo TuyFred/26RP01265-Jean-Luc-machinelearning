@@ -24,6 +24,19 @@ if "selected_project" not in st.session_state:
 project = st.session_state.selected_project
 
 if project is None:
+    st.markdown(
+        """
+        <style>
+            .stApp {
+                background: linear-gradient(160deg, #D5E2F2 0%, #F4F7FB 42%, #C9D8EC 100%) !important;
+            }
+            [data-testid="stHeader"] {
+                background: linear-gradient(160deg, #D5E2F2 0%, #F4F7FB 100%) !important;
+            }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
     hero(APP_TITLE)
     left, right = st.columns(2, gap="large")
     with left:
